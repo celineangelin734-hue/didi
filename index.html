@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title> Aldy Pratama</title>
+    <title>Aldy Pratama</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
 
@@ -236,10 +236,6 @@
             height: 100%;
             object-fit: cover;
         }
-
-        .youtube-player {
-            margin-top: 20px;
-        }
     </style>
 </head>
 
@@ -264,19 +260,7 @@
             <div class="skill">Bahasa Alien</div>
             <div class="skill">Menggoda Gadis</div>
         </div>
-
-        <div class="youtube-player">
-            <iframe id="ytplayer" width="100%" height="80"
-                src="https://www.youtube.com/embed/2ZIpFytCSVc?autoplay=1&mute=1" frameborder="0"
-                allow="autoplay; encrypted-media" allowfullscreen></iframe>
-        </div>
     </div>
-    <script>
-        const iframe = document.getElementById('ytplayer');
-        document.body.addEventListener('click', () => {
-            iframe.src = iframe.src.replace('mute=1', 'mute=0');
-        }, { once: true });
-    </script>
 </body>
 
 </html>
